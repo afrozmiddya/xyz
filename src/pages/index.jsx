@@ -1,6 +1,7 @@
 export { LandingPage } from './public/LandingPage';
 export { LoginPage } from './public/LoginPage';
 export { RegisterPage } from './public/RegisterPage';
+export { AdminLoginPage } from './public/AdminLoginPage';
 export { StudentDashboard } from './student/StudentDashboard';
 export { ApplicationForm } from './student/ApplicationForm';
 export { StudentDocuments } from './student/StudentDocuments';

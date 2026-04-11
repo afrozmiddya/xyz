@@ -1,15 +1,25 @@
 import { Link } from 'react-router-dom';
 import { LogIn } from 'lucide-react';
+import collegeImg from '../../assets/college.jpg';
+
 
 export function LoginPage() {
     return (
         <div className="min-h-[calc(100vh-72px)] flex">
             {/* Left side - Image/Illustration */}
-            <div className="hidden lg:flex w-1/2 bg-primary/10 relative items-center justify-center overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20" />
+            <div className="hidden lg:flex w-1/2 bg-black relative items-center justify-center overflow-hidden">
+                {/* Background Image with low opacity */}
+                <div
+                    className="absolute inset-0 z-0 opacity-40 bg-cover bg-center bg-no-repeat"
+                    style={{ backgroundImage: `url(${collegeImg})` }}
+                />
+
+                {/* Optional dark gradient overlay for better text readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-0" />
+                
                 <div className="relative z-10 text-center px-12">
-                    <h2 className="text-4xl font-bold text-text mb-4">Welcome Back to Adminia</h2>
-                    <p className="text-lg text-gray-600">Access your dashboard to continue your admission process.</p>
+                    <h2 className="text-4xl font-bold text-white mb-4">Welcome Back to Adminia</h2>
+                    <p className="text-lg text-gray-300">Access your dashboard to continue your admission process.</p>
                 </div>
             </div>
 
@@ -20,7 +30,7 @@ export function LoginPage() {
                         <div className="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center mx-auto mb-4">
                             <LogIn className="w-6 h-6" />
                         </div>
-                        <h2 className="text-2xl font-bold text-text mb-2">Student Login</h2>
+                        <h2 className="text-2xl font-bold text-text mb-2">Login</h2>
                         <p className="text-gray-500">Enter your credentials to access your account</p>
                     </div>
 

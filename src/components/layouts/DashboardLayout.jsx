@@ -26,9 +26,9 @@ export default function DashboardLayout({ navigation, title }) {
                 </div>
                 <nav className="p-4 space-y-2">
                     {navigation.map((item) => {
-                        const isActive = location.pathname.startsWith(item.href) && (item.href !== '/student' && item.href !== '/admin');
-                        const isExact = location.pathname === item.href;
-                        const currentActive = item.href === '/student' || item.href === '/admin' ? isExact : isActive || isExact;
+                        const currentActive = (item.href === '/student' || item.href === '/admin' || item.href === '/') 
+                            ? location.pathname === item.href 
+                            : location.pathname.startsWith(item.href);
 
                         const Icon = item.icon;
 

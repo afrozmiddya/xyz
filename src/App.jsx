@@ -8,6 +8,7 @@ import {
   LandingPage,
   LoginPage,
   RegisterPage,
+  AdminLoginPage,
   StudentDashboard,
   ApplicationForm,
   StudentDocuments,
@@ -42,6 +43,7 @@ export default function App() {
           <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
+          <Route path="/admin-login" element={<AdminLoginPage />} />
         </Route>
 
         {/* Student Portal */}

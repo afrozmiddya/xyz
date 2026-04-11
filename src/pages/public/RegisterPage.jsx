@@ -1,15 +1,24 @@
 import { Link } from 'react-router-dom';
 import { UserPlus } from 'lucide-react';
+import collegeImg from '../../assets/college.jpg';
 
 export function RegisterPage() {
     return (
         <div className="min-h-[calc(100vh-72px)] flex">
             {/* Left side - Image/Illustration */}
-            <div className="hidden lg:flex w-1/2 bg-primary/10 relative items-center justify-center overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-secondary/20" />
+            <div className="hidden lg:flex w-1/2 bg-black relative items-center justify-center overflow-hidden">
+                {/* Background Image with low opacity */}
+                <div
+                    className="absolute inset-0 z-0 opacity-40 bg-cover bg-center bg-no-repeat"
+                    style={{ backgroundImage: `url(${collegeImg})` }}
+                />
+
+                {/* Optional dark gradient overlay for better text readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-0" />
+
                 <div className="relative z-10 text-center px-12">
-                    <h2 className="text-4xl font-bold text-text mb-4">Start Your Journey</h2>
-                    <p className="text-lg text-gray-600">Create an account to submit and track your admission application effortlessly.</p>
+                    <h2 className="text-4xl font-bold text-white mb-4">Start Your Journey</h2>
+                    <p className="text-lg text-gray-300">Create an account to submit and track your admission application effortlessly.</p>
                 </div>
             </div>
 
